@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<title>ASHBOUND: Сүүлчийн хонх</title>
+<meta name="description" content="Найзуудтайгаа хөтөч дээр тоглох 3D адал явдалт тоглоом. Дэнлүүтэй тосгон, сүмийн доорх хонх, чиний оронд үхдэг хүмүүс.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:url" content="https://munh68105-dot.github.io/ashbound/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ASHBOUND: Сүүлчийн хонх">
+<meta property="og:description" content="Найз чинь чамайг тоглоомдоо урьж байна.">
+<meta property="og:image" content="https://munh68105-dot.github.io/ashbound/cover.jpg">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage"></div>
+<div id="hud" hidden>
+  <div id="obj"><span id="objT"></span></div>
+  <ul id="party" hidden></ul><div id="tags"></div>
+  <div id="stats"><div id="lack" hidden></div><div class="bar hp"><i id="hp"></i><b id="hpx"></b></div><div class="bar st"><i id="st"></i></div><div class="bar wm"><i id="wm"></i></div><div id="soup"></div></div>
+  <div id="boss" hidden><b id="bossN"></b><div class="bar"><i id="bossH"></i></div></div>
+  <div id="mark" hidden><i></i><span></span></div><div id="lockd" hidden></div><div id="prompt" hidden></div>
+  <div id="downed" hidden></div><div id="asked" hidden></div>
+  <div id="touch" hidden><div id="pad"><i></i></div><div id="btns"></div></div>
+</div>
+<div id="sub"></div>
+<div id="toast" role="status"></div>
+<div id="hold" hidden></div><div id="click" hidden></div><div id="fps" hidden></div>
+<div id="chapter"><h2></h2><p></p></div>
+<div class="lb top"></div><div class="lb bot"></div>
+<div id="talk" hidden><div id="who"></div><p id="line"></p><div id="opts"></div></div>
+<main id="screen"><div id="load"><h1>ASHBOUND</h1><p id="loadT">Шөнийг зурж байна</p><div class="bar"><i id="loadB"></i></div></div></main>
+<script type="module" src="game.js"></script>
+</body>
+</html>
